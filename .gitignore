@@ -1,0 +1,16 @@
+public/
+src/
+backend/
+node_modules/
+dist/
+build/
+*.log
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
